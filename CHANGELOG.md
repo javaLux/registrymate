@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Released]
 
+## [1.1.2] - 2026-12-19
+* updated dependencies
+* updated to go version 1.27.5
+
+---
+
 ## [1.1.1] - 2026-05-18
 * updated dependencies
 * updated to go version 1.26.3
